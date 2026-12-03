@@ -6,7 +6,7 @@
 
 <img src="https://raw.githubusercontent.com/samruddhij01/samruddhij01/main/banner (2).png" alt="Samruddhi Jadhav header" width="100%"/>
 
-I'm a **Software Developer** who loves writing clean, efficient code and building things that solve real problems. My foundation is in **C and C++**, and I now work with **Python, Flask, and Django** for backend development, along with **JavaScript, HTML, and CSS** for the frontend, and **SQL** for managing data. Right now, I'm focused on strengthening my **Data Structures & Algorithms (DSA)** skills to become a better problem solver.
+I'm a **Python Developer** who loves writing clean, efficient code and building things that solve real problems. My foundation is in **C and C++**, and I now work with **Python, Flask, and Django** for backend development, along with **JavaScript, HTML, and CSS** for the frontend, and **SQL** for managing data. Right now, I'm focused on strengthening my **Data Structures & Algorithms (DSA)** skills to become a better problem solver.
 
 ### Find me around the web 🌐:
 
