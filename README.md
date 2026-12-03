@@ -4,7 +4,9 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/samruddhij01/samruddhij01/main/Banner_2.png.webp" alt="Samruddhi Jadhav Header" width="100%"/>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/samruddhij01/samruddhij01/main/Banner_2.png" width="100%" alt="Python Developer Banner"/>
+</div>
 
 I'm a **Python Developer** who loves writing clean, efficient code and building things that solve real problems. My foundation is in **C and C++**, and I now work with **Python, Flask, and Django** for backend development, along with **JavaScript, HTML, and CSS** for the frontend, and **SQL** for managing data. Right now, I'm focused on strengthening my **Data Structures & Algorithms (DSA)** skills to become a better problem solver.
 
